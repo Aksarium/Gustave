@@ -1,0 +1,17 @@
+# Private values
+secrets.h
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+
+# Editors and system files
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store
